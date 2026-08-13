@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi Monitoring Alat Terinstall IMEDIN",
+  "description": "Sistem Monitoring After-Sales & Tracking Alat Kesehatan Terinstall PT Inovasi Medik Indonesia",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

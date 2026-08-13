@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" width="520" height="260">
+  <!-- Background transparent or pure white when needed -->
+  <g transform="translate(10, 10)">
+    <!-- 4-Petal Cross Icon (Acts as the dot of the 'i') -->
+    <g id="cross-icon">
+      <!-- Top Petal (Red-Orange) -->
+      <rect x="42" y="0" width="28" height="64" rx="14" fill="#D84A2A"/>
+      <!-- Left Petal (Teal Green) -->
+      <rect x="0" y="42" width="64" height="28" rx="14" fill="#2E7D6A"/>
+      <!-- Right Petal (Golden Amber) -->
+      <rect x="48" y="42" width="64" height="28" rx="14" fill="#ECA248"/>
+      <!-- Bottom Petal (Navy Blue) -->
+      <rect x="42" y="48" width="28" height="64" rx="14" fill="#1B2B68"/>
+      <!-- Dark overlap center -->
+      <path d="M 42 42 L 70 42 L 70 70 L 42 70 Z" fill="#152252" opacity="0.4"/>
+    </g>
+
+    <!-- Stem of the first 'i' in imedin -->
+    <rect x="42" y="122" width="28" height="66" rx="4" fill="#1B2B68"/>
+
+    <!-- Rest of wordmark "medin" -->
+    <text x="82" y="188" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-weight="900" font-size="112" fill="#1B2B68" letter-spacing="-3">medin</text>
+
+    <!-- Tagline: "Innovating a world of healthcare" -->
+    <text x="6" y="232" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="25.5" fill="#1B2B68" letter-spacing="-0.3">Innovating a world of healthcare</text>
+  </g>
+</svg>
